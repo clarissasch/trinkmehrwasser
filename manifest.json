@@ -1,0 +1,15 @@
+{
+  "name": "Water Tracker",
+  "short_name": "Water",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#74ebd5",
+  "theme_color": "#4facfe",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/824/824239.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

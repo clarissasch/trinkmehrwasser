@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Water Tracker 💧</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <div class="container">
+    <h1>💧 Water Tracker</h1>
+    <p class="subtitle">Bleib hydriert. Tracke dein Wasser.</p>
+
+    <div class="card">
+      <h2 id="count">0 Gläser</h2>
+      <div class="buttons">
+        <button onclick="addWater()">+ Glas</button>
+        <button onclick="removeWater()">- Glas</button>
+      </div>
+
+      <div class="progress">
+        <div id="bar"></div>
+      </div>
+
+      <p>Ziel: 8 Gläser</p>
+    </div>
+
+    <button class="reset" onclick="reset()">Reset</button>
+  </div>
+
+  <script src="app.js"></script>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
